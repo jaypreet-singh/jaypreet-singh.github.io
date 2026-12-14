@@ -130,13 +130,6 @@ var ICON_OPEN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stro
     var o = tabs.classList.toggle("open");
     toggle.setAttribute("aria-expanded", o ? "true" : "false");
   });
-  document.addEventListener("click", function (e) {
-    var d = document.querySelector(".resume-menu");
-    if (d.open && !d.contains(e.target)) d.removeAttribute("open");
-  });
-  document.querySelectorAll(".resume-menu a").forEach(function (a) {
-    a.addEventListener("click", function () { a.closest("details").removeAttribute("open"); });
-  });
 })();
 
 /* ----- Contact ----- */

@@ -156,7 +156,7 @@ var KB = [
   { k: ["visa", "sponsorship", "sponsor", "work authorization", "authorization", "authorized", "authorised", "eligible", "eligibility", "citizen", "green card", "work permit", "opt", "h1b", "h-1b"], a: "Work-authorization details are best confirmed with Jaypreet directly. Email <b>s.jaypreet@gmail.com</b> and he'll reply quickly.", l: ["#contact", "Contact him"] },
   { k: ["salary", "compensation", "pay", "rate", "expected"], a: "Compensation is best discussed directly. Reach him at <b>s.jaypreet@gmail.com</b>.", l: ["#contact", "Contact him"] },
   { k: ["contact", "email", "reach", "hire", "interview", "call", "phone", "connect", "message"], a: "Email <b>s.jaypreet@gmail.com</b>, connect on LinkedIn (linkedin.com/in/jaypreet-singh), or use the message form on the Contact page.", l: ["#contact", "Contact page"] },
-  { k: ["resume", "résumé", "cv"], a: "Use the <b>Résumé</b> button at the top right. There's a Data Engineer version and a Data Analyst version (PDF).", l: ["#home", "Home"] },
+  { k: ["resume", "résumé", "cv"], a: "Jaypreet shares his résumé on request. Send a quick note through the <b>Contact</b> form or email <b>s.jaypreet@gmail.com</b> and he'll send the version that fits your role.", l: ["#contact", "Contact"] },
   { k: ["years", "experience", "experienced", "how long", "senior", "seniority", "level"], a: "<b>5+ years</b> across data engineering, BI and analytics: Populus Health (2021–2024) and NStarX (2025–present), plus graduate ML projects.", l: ["#experience", "Experience"] },
   { k: ["ai", "ml", "machine learning", "model", "models", "predict", "prediction", "forecast", "forecasting", "artificial intelligence"], a: "His ML work includes <b>Prophet, ARIMA/SARIMAX and XGBoost</b> forecasts to 2030, <b>Random Forest/XGBoost</b> classification for toll violations, <b>Azure AutoML</b> model selection, and an <b>SVM</b> cancer classifier at 98% accuracy. He also completed an AI Engineer bootcamp and uses LLM tools.", l: ["#home", "AI & ML section"] },
   { k: ["etl", "pipeline", "pipelines", "data engineering", "ingestion", "npi", "api"], a: "His flagship pipeline pulls <b>500K+ provider records</b> from the NPI Registry API in Python, with rate-limit throttling, checkpoint restarts, fail-safe logging and 100% validation. He's also automated ETL across MySQL, BigQuery and GA4.", l: ["case:npi", "NPI pipeline case study"] },
@@ -277,8 +277,6 @@ function closeChat() { chat.classList.remove("open"); document.getElementById("c
     ["Skills", "Page", function () { location.hash = "skills"; }], ["Contact", "Page", function () { location.hash = "contact"; }],
     ["Job-match checker", "Tool", function () { goTo("skills", "fit"); }], ["Startup collaboration", "Section", function () { goTo("home", "startup"); }],
     ["Ask the assistant", "Tool", function () { openChat(); }],
-    ["Data Engineer résumé (PDF)", "Download", function () { window.open("assets/Jaypreet_Singh_Data_Engineer_Resume.pdf", "_blank", "noopener"); }],
-    ["Data Analyst résumé (PDF)", "Download", function () { window.open("assets/Jaypreet_Singh_Data_Analyst_Resume.pdf", "_blank", "noopener"); }],
     ["Copy email address", "Action", function () { try { navigator.clipboard.writeText(SITE.email).then(function () { toast("Email copied: " + SITE.email); }, function () { toast(SITE.email); }); } catch (e) { toast(SITE.email); } }],
     ["Switch light / dark theme", "Action", function () { document.getElementById("theme-toggle").click(); }],
     ["LinkedIn profile", "Link", function () { window.open(SITE.linkedin, "_blank", "noopener"); }],
@@ -293,7 +291,7 @@ function closeChat() { chat.classList.remove("open"); document.getElementById("c
     sel = Math.min(sel, Math.max(shown.length - 1, 0));
     list.innerHTML = shown.length ? shown.map(function (it, i) {
       return '<li role="option" id="ck-' + i + '" aria-selected="' + (i === sel) + '" data-i="' + i + '"><span>' + escH(it[0]) + "</span><small>" + it[1] + "</small></li>";
-    }).join("") : '<li class="empty">No results. Try “Power BI”, “résumé” or “contact”.</li>';
+    }).join("") : '<li class="empty">No results. Try “Power BI”, “Looker” or “contact”.</li>';
     input.setAttribute("aria-activedescendant", shown.length ? "ck-" + sel : "");
     var a = list.querySelector('[aria-selected="true"]'); if (a) a.scrollIntoView({ block: "nearest" });
   }

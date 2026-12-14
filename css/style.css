@@ -104,13 +104,6 @@ p { margin: 0; }
 .theme-toggle .moon { display: none; }
 :root[data-theme="dark"] .theme-toggle .sun { display: none; }
 :root[data-theme="dark"] .theme-toggle .moon { display: block; }
-.resume-menu { position: relative; }
-.resume-menu summary { list-style: none; cursor: pointer; padding: 9px 16px; border-radius: 12px; font-weight: 700; font-size: 14px; color: var(--on-accent); background: linear-gradient(135deg, var(--accent), var(--accent-2)); white-space: nowrap; }
-.resume-menu summary::-webkit-details-marker { display: none; }
-.resume-menu .menu { position: absolute; right: 0; top: calc(100% + 10px); background: var(--surface-2); border: 1px solid var(--line); border-radius: 14px; padding: 6px; min-width: 250px; box-shadow: 0 24px 48px -20px rgba(0,0,0,.45); }
-.resume-menu .menu a { display: flex; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 10px; color: var(--text); text-decoration: none; font-weight: 600; font-size: 14.5px; }
-.resume-menu .menu a:hover { background: var(--chip); }
-.resume-menu .menu small { display: block; color: var(--muted); font-weight: 500; font-size: 12.5px; }
 .menu-toggle { display: none; }
 @media (max-width: 960px) {
   .menu-toggle { display: inline-grid; }
@@ -118,7 +111,7 @@ p { margin: 0; }
   .tabs.open { display: flex; }
   .tabs a { padding: 12px 16px; font-size: 16px; border-radius: 12px; }
 }
-@media (max-width: 460px) { .brand .name { display: none; } .resume-menu summary { padding: 9px 12px; } }
+@media (max-width: 460px) { .brand .name { display: none; } }
 
 /* ---------------- Views ---------------- */
 .view { display: none; }
@@ -536,7 +529,7 @@ dialog.cmdk::backdrop { background: rgba(3, 7, 15, .55); backdrop-filter: blur(4
   body { background: #fff; font-size: 12.5px; }
   body::before, body::after { display: none; }
   .topbar { position: static; background: #fff; border-bottom: 1px solid var(--line); backdrop-filter: none; }
-  .tabs, .theme-toggle, .menu-toggle, .resume-menu, .chat, .chat-fab, .cmdk, .toast, .marquee, .tools-strip, .try-title, .filters, .ring, .startup-cta, .startup-glow { display: none !important; }
+  .tabs, .theme-toggle, .menu-toggle, .chat, .chat-fab, .cmdk, .toast, .marquee, .tools-strip, .try-title, .filters, .ring, .startup-cta, .startup-glow { display: none !important; }
   .grad { background: none !important; -webkit-background-clip: border-box; background-clip: border-box; color: var(--accent) !important; }
   .card { box-shadow: none; backdrop-filter: none; break-inside: avoid; }
   .proj, .job, .step, .layer, .edu, .cert, .kpi, .ai, .org { break-inside: avoid; }
